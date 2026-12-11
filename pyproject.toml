@@ -154,6 +154,7 @@ ignore = [
 # confusables (Cyrillic / Greek / Cherokee lookalikes, full-width ASCII)
 # because the whole purpose of the file is to detect / fold them.
 "src/signet/checks/prompt_injection.py" = ["RUF001", "RUF002", "RUF003"]
+"src/signet/checks/prompt_decoders.py" = ["RUF001", "RUF002", "RUF003"]
 
 [tool.ruff.format]
 quote-style = "double"
