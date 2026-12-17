@@ -2,7 +2,7 @@
 
 **Status:** Production-shipping public OSS. Pre-1.0.
 **Visibility:** Public. Apache-2.0.
-**Owner:** Thornveil LLC.
+**Owner:** Thornveil LLC (open-source Apache-2.0 project)
 **Last reviewed:** 2026-05-22
 
 This roadmap is the source-of-truth narrative for where Signet is, and what
@@ -151,9 +151,6 @@ The state where Signet materially advances Auspex federal sales.
 **Target: 2027-10-31.** Workshop paper minimum. Targets: USENIX Security AISec workshop, ACM CCS AISec, IEEE SaTML.
 **Success:** Paper accepted to peer-reviewed venue; preprint on arXiv.
 
-### M20. Federal procurement reference
-**Target: 2027-12-31.** Bonus / stretch milestone. Signet referenced in 1+ federal procurement requirements document (BAA, SOW, capability description). Even a single SBIR Phase II call mentioning "Signet-compatible" or "capability-gated safety" is a major win.
-**Success:** Public federal procurement document references Signet by name OR by capability pattern.
 
 ### M21. v1.x stable, 18+ months without breaking change
 **Target: 2027-08-15.** Demonstrate API stability discipline. From v1.0.0 release (~2027-02-15) plus 18 months = mid-2028 actually. By end of 2027 we'd be at 10 months stable — milestone target reframed to "no breaking change since v1.0 cut".
