@@ -10,7 +10,7 @@ endpoint isn't reachable.
 
 Run with::
 
-    SIGNET_TEST_RIGRUN_URL=https://sn4622129582.tail5bcfa2.ts.net:6443/v1 \\
+    SIGNET_TEST_RIGRUN_URL=https://rigrun.example.local:6443/v1 \\
         pytest -m integration tests/integration/test_against_rigrun.py
 """
 

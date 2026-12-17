@@ -101,7 +101,7 @@ def rigrun_url() -> str | None:
     """RigRun proxy URL via Tailscale. Skips tests when unset.
 
     Set ``SIGNET_TEST_RIGRUN_URL`` to the classification-proxy endpoint,
-    e.g. ``https://sn4622129582.tail5bcfa2.ts.net:6443/v1``.
+    e.g. ``https://rigrun.example.local:6443/v1``.
     """
     return os.environ.get("SIGNET_TEST_RIGRUN_URL")
 
